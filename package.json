@@ -1,0 +1,37 @@
+{
+  "name": "@lxgicstudios/driftcheck",
+  "version": "1.0.0",
+  "description": "Focus drift detector. Periodic check-ins to keep you on task during deep work sessions.",
+  "main": "dist/index.js",
+  "bin": {
+    "drift": "dist/cli.js",
+    "driftcheck": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "focus",
+    "productivity",
+    "pomodoro",
+    "distraction",
+    "deep-work",
+    "time-tracking",
+    "cli"
+  ],
+  "author": "LXGIC Studios <lxgicstudios@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxgicstudios/driftcheck.git"
+  },
+  "homepage": "https://github.com/lxgicstudios/driftcheck#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/driftcheck/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
